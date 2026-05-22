@@ -1,8 +1,7 @@
-# MJD GAN
+# JumpSDE-GAN
 
 A GAN-based neural SDE framework for stochastic processes with jumps.
-Targets Merton Jump Diffusion (MJD) and related jump-diffusion processes,
-with conditional forecasting from historical context and pathwise evaluation.
+Targets jump-diffusion processes with conditional forecasting from historical context and pathwise evaluation.
 
 ## Quick start
 
@@ -37,7 +36,7 @@ cells.
 ├── evaluation.py                  one file: marginal + conditional + phase + jump-diag + CSV
 ├── configs/{default,scenarios}.py CFG dict + 4 synthetic scenarios + BTC
 ├── models/
-│   ├── gan_jump.py                Jump-GAN — the contribution
+│   ├── gan_jump.py                JumpSDE-GAN — the contribution
 │   ├── _architecture_jump.py      generator with inhomogeneous (lam,mu_J,sigma_J)(t,x)
 │   ├── _architecture.py           continuous SDE-GAN building blocks
 │   ├── _jump_likelihood.py        compound-Poisson + diffusion NLL
@@ -57,7 +56,7 @@ cells.
 | `arima`      | ARIMA        | auto-ARIMA(p,d,q) on raw prices              |
 | `mjd`        | MJD-MLE      | Merton JD with closed-form likelihood        |
 | `neural_mjd` | Neural-MJD   | Gao et al. (2025), paper-strict variant      |
-| `gan_jump`   | Jump-GAN     | this work — WGAN + compound-Poisson NLL      |
+| `gan_jump`   | JumpSDE-GAN     | this work — WGAN + compound-Poisson NLL      |
 
 ## Evaluation layers (all in `evaluation.py`)
 
