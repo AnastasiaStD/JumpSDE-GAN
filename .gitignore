@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+exps/
+*.pt
+*.ckpt
+data_cache/
+*.parquet
+*.pdf
+*.png
+.DS_Store
+.idea/
+.vscode/
